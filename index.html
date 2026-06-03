@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>stilifer</title>
+  <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+
+  <!-- Фоновые декоративные элементы -->
+  <div class="bg-doodle bg-doodle-left"></div>
+  <div class="bg-doodle bg-doodle-right"></div>
+
+  <div class="page-wrapper">
+
+    <header class="top-header">
+      <div class="avatar-block">
+        <!-- Можешь заменить на свой рисунок в стиле скетча -->
+        <div class="avatar-circle">
+          <span class="avatar-face">:)</span>
+        </div>
+      </div>
+      <div class="title-block">
+        <h1>mashusha</h1>
+        <p class="subtitle">тихий уголок науки, моды и странного воображения</p>
+      </div>
+    </header>
+
+    <nav class="nav-menu">
+      <button class="nav-button" data-target="about">обо мне</button>
+      <button class="nav-button" data-target="passions">увлечения</button>
+      <button class="nav-button" data-target="blog">записи</button>
+      <button class="nav-button" data-target="contacts">контакты</button>
+    </nav>
+
+    <main class="content">
+      <section id="about" class="card">
+        <h2>обо мне</h2>
+        <p>
+          Привет. Я [Твоё Имя]. Я живу между молекулярной биологией, кутюрной модой и авторским кинематографом.
+          Иногда это похоже на эксперимент, который вышел из‑под контроля, но именно в этом и есть красота.
+        </p>
+        <p>
+          Мне близка атмосфера белого пространства: тишина, минимализм, немного детских линий и тревожных мыслей.
+          Я рисую насекомых и беспозвоночных, много думаю о науке и слушаю музыку, чтобы мир не был слишком громким.
+        </p>
+      </section>
+
+      <section id="passions" class="card">
+        <h2>увлечения</h2>
+
+        <div class="passion">
+          <h3>авторское кино</h3>
+          <p>
+            Французская новая волна — мой внутренний кинозал.  
+            Годар и Трюффо учат меня не бояться пустых кадров, тишины и странных монтажных решений — и в кино, и в жизни, и в науке.
+          </p>
+        </div>
+
+        <div class="passion">
+          <h3>насекомые и беспозвоночные</h3>
+          <p>
+            Я рисую насекомых как маленьких героев: слегка хрупких, немного инопланетных.  
+            В каждой лапке и каждом сегменте спрятана история эволюции, которую можно прочитать как комикс.
+          </p>
+        </div>
+
+        <div class="passion">
+          <h3>молекулярная биология</h3>
+          <p>
+            Апоптоз, сигнальные пути, биотехнологии — это мой язык.  
+            Иногда мне кажется, что клетки тоже переживают драму, просто делают это в белках и каскадах.
+          </p>
+        </div>
+
+        <div class="passion">
+          <h3>музыка</h3>
+          <p>
+            Я играю на гитаре и фортепиано.  
+            В плейлисте — <strong>Queen</strong>, <strong>Elton John</strong>, <strong>Lady Gaga</strong>, <strong>Twenty One Pilots</strong>.  
+            Это саундтрек к ночным данным, рисункам и мыслям, которые сложно вслух объяснить.
+          </p>
+        </div>
+
+        <div class="passion">
+          <h3>мода</h3>
+          <p>
+            Я люблю моду, которая ведёт себя как персонаж игры: чуть нелогичная, слишком выразительная, не для «обычной жизни».  
+            Кутюр для меня — способ сказать «я здесь» без единого слова.
+          </p>
+        </div>
+      </section>
+
+      <section id="blog" class="card">
+        <h2>записи</h2>
+
+        <article class="post">
+          <h3>кино как лаборатория</h3>
+          <p>
+            Иногда я думаю, что хороший фильм — это тоже эксперимент: гипотеза, настройки света, время экспозиции.
+            В этом тексте я сравниваю французскую новую волну и научный метод.
+          </p>
+          <a href="#" class="post-link">читать дальше…</a>
+        </article>
+
+        <article class="post">
+          <h3>насекомые и тихие миры</h3>
+          <p>
+            Насекомые живут в своих микровселенных, и наблюдать за ними — как подглядывать за маленькой RPG,
+            где каждый шаг — риск и чудо одновременно.
+          </p>
+          <a href="#" class="post-link">читать дальше…</a>
+        </article>
+
+        <article class="post">
+          <h3>ночная музыка для клеток</h3>
+          <p>
+            Плейлист, который звучит в голове, когда я думаю о белках, модификациях и странных результатах.
+            Queen, Elton John, Lady Gaga и Twenty One Pilots становятся персонажами этого мира.
+          </p>
+          <a href="#" class="post-link">читать дальше…</a>
+        </article>
+      </section>
+
+      <section id="contacts" class="card">
+        <h2>контакты</h2>
+        <p>если тебе откликаются наука, мода, странные истории и старые игры — можешь написать мне.</p>
+        <ul class="contact-listst">
+          <li>e‑mail: <span class="mono">nov.mary10gmail.com</span></l/li>
+          <li>telegram, instagram: <span class="mono">@eulimidae</span></l/li>
+          <li>github: <span class="mono">jennifki</span></li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2026 Maria A. Novikova · белое пространство, насекомые и немного музыки</p>
+      <p class="small">иногда странные вещи помогают чувствовать себя живым.</p>
+    </footer>
+
+  </div>
+
+  <script>
+    // простое переключение секций по кнопкам, как «меню» в игре
+    const buttons = document.querySelectorAll('.nav-button');
+    const sections = document.querySelectorAll('main .card');
+
+    buttons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const target = btn.dataset.target;
+        sections.forEach(sec => {
+          sec.style.display = (sec.id === target) ? 'block' : 'none';
+        });
+      });
+    });
+
+    // по умолчанию показываем "обо мне"
+    sections.forEach(sec => {
+      sec.style.display = (sec.id === 'about') ? 'block' : 'none';
+    });
+  </script>
+
+</body>
+</html>

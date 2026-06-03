@@ -1,0 +1,243 @@
+/* базовые настройки */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #ffffff;
+  color: #000000;
+  font-family: "Courier New", monospace;
+  font-size: 14px;
+}
+
+/* фоновые дудлы по бокам (можешь заменить на свои png/gif) */
+
+.bg-doodle {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  width: 200px;
+  background-repeat: repeat-y;
+  opacity: 0.8;
+  image-rendering: pixelated;
+  z-index: 0;
+}
+
+.bg-doodle-left {
+  left: 0;
+  background-image: url("image.png"); /* твой рисунок/паттерн */
+}
+
+.bg-doodle-right {
+  right: 0;
+  background-image: url("image2.png");
+}
+
+/* обёртка страницы */
+
+.page-wrapper {
+  position: relative;
+  z-index: 1;
+  max-width: 720px;
+  margin: 20px auto;
+  border: 4px solid #000000;
+  background: #ffffff;
+  box-shadow: 0 0 0 4px #000000;
+  padding: 10px 18px 18px;
+}
+
+/* верхняя часть */
+
+.top-header {
+  display: flex;
+  align-items: center;
+  border-bottom: 3px solid #000000;
+  padding-bottom: 10px;
+  margin-bottom: 10px;
+}
+
+.avatar-block {
+  margin-right: 15px;
+}
+
+.avatar-circle {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  border: 3px solid #000000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+}
+
+.avatar-face {
+  font-size: 24px;
+}
+
+.title-block h1 {
+  font-size: 24px;
+  text-transform: lowercase;
+  margin-bottom: 4px;
+}
+
+.subtitle {
+  font-size: 12px;
+  color: #823073;
+}
+
+/* навигация в виде кнопок, как меню игры */
+
+.nav-menu {
+  display: flex;
+  gap: 8px;
+  margin: 8px 0 12px;
+}
+
+.nav-button {
+  flex: 1;
+  border: 2px solid #000000;
+  background: #ffffff;
+  padding: 4px 0;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 12px;
+  text-transform: lowercase;
+}
+
+.nav-button:hover {
+  background: #702963;
+  border: 2px solid #702963;
+  color: #ffffff;
+}
+
+/* контент и карточки */
+
+.content {
+  margin-top: 4px;
+}
+
+.card {
+  border: 3px solid #000000;
+  padding: 10px;
+  margin-bottom: 10px;
+  background: #ffffff;
+}
+
+.card h2 {
+  font-size: 18px;
+  text-transform: lowercase;
+  border-bottom: 2px solid #000000;
+  margin-bottom: 8px;
+  padding-bottom: 2px;
+}
+
+.card h3 {
+  font-size: 14px;
+  text-transform: lowercase;
+  margin-top: 8px;
+  margin-bottom: 4px;
+}
+
+p {
+  margin-bottom: 6px;
+  line-height: 1.5;
+}
+
+/* блоки увлечений */
+
+.passion {
+  border: 1px solid #000000;
+  padding: 6px;
+  margin-bottom: 6px;
+}
+
+/* записи блога */
+
+.post {
+  border: 1px dashed #000000;
+  padding: 6px;
+  margin-bottom: 6px;
+}
+
+.post:hover {
+  transition: all 1s ease-in;
+  box-shadow: 3px 2px 3px 1px #702963;
+  transform: translateX(-3px) translateY(-1px);
+}
+
+.post-link {
+  display: inline-block;
+  margin-top: 4px;
+  font-size: 12px;
+  text-decoration: none;
+  color: #000000;
+  border-bottom: 1px solid #000000;
+}
+
+.post-link:hover {
+  background: #702963;
+  color: #ffffff;
+}
+
+/* контакты */
+
+.contact-list {
+  list-style: none;
+  margin-top: 4px;
+
+}
+
+.contact-list li {
+  margin-bottom: 4px;
+}
+
+.mono {
+  font-family: "Lucida Console", Monaco, monospace;
+}
+
+/* футер */
+
+.footer {
+  border-top: 2px solid #000000;
+  margin-top: 8px;
+  padding-top: 6px;
+  font-size: 11px;
+  text-align: center;
+}
+
+.footer .small {
+  color: #555555;
+  margin-top: 2px;
+}
+
+/* адаптивность */
+
+@media (max-width: 800px) {
+  .bg-doodle {
+    display: none;
+  }
+
+  .page-wrapper {
+    margin: 5px;
+  }
+
+  .top-header {
+    flex-direction: row;
+  }
+}
+
+@media (max-width: 500px) {
+  .top-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+
+  .avatar-block {
+    margin-right: 0;
+  }
+}
